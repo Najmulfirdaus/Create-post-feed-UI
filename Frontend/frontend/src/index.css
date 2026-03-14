@@ -1,0 +1,50 @@
+.create-post-section{
+  display:flex;
+  height:100%;
+  width:100%;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap:20px;
+  background-color: antiquewhite;
+}
+.create-post-section form{
+  display:flex;
+  height:100%;
+  width:100%;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: antiquewhite;
+}
+.create-post-section input,create-post-section textarea{
+ width:300px;
+ margin:10px 0;
+ padding:10px;
+ border-radius: 4px;
+}
+.create-post-section button{
+ background-color: aquamarine;
+ padding :2px;
+  border-radius: 4px;
+
+}
+html,body{
+  height:100%;
+  width:100%
+}
+.feed-section{
+  display:flex;
+  justify-content: start;
+  align-items: center;
+  height:100%;
+  width:100%;
+  padding:20px;
+  gap:20px;
+  flex-direction: column;
+}
+.post-card{
+  background-color: white;
+  padding:20px;
+  border-radius:8px;width:400px;margin-bottom:20px;
+}
